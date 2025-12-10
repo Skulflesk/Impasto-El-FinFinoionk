@@ -1,0 +1,170 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="stylesColor.css">
+    <style>
+             #impastoMessage {
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 88px;
+            color: orange;
+            font-weight: bold;
+            text-align: center;
+            z-index: 1000;
+            animation: hideImpasto 6s forwards;
+            pointer-events: none;
+        }
+
+        #subMessage {
+            font-size: 36px;
+            color: orange;
+            margin-top: 10px;
+        }
+
+        @keyframes hideImpasto {
+            0% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { opacity: 0; display: none; }
+        }
+
+        #startOverlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0,0,0,0.6);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            z-index: 2000;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+     <div id="startOverlay">Click to Start</div>
+
+    <div id="impastoMessage">
+        Impasto
+        <div id="subMessage">Survive to paint</div>
+    </div>
+
+    <p id="scoreDisplay">Score</p>
+
+    <canvas id="myCanvas" height="600" width="600"></canvas>
+    <canvas id="myCanvas2" height="600" width="600"></canvas>
+
+    <img id="coin"
+         src="https://th.bing.com/th/id/R.8b3e1a05e652898cbc5ea74265cec005?rik=y1HY8El4OlqLJw&riu=http%3a%2f%2fwww.pngall.com%2fwp-content%2fuploads%2f4%2fDollar-Gold-Coin.png&ehk=QZFKRXZph1qha7R3yq4y0oY%2f4%2fAt0YWPFYFGZnOXcR4%3d&risl=&pid=ImgRaw&r=0"
+         hidden>
+
+    <br>
+    <button id="drawSky">Draw Sky</button>
+    <button id="drawSun">Draw Sun</button>
+    <button id="drawGrass">Draw Sand</button>
+    <button id="drawRock">Draw Rock</button>
+    <button id="drawLuke">Draw Luke</button>
+    <button id="drawFire">Draw Fire</button>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="stylesColor.css">
+
+    <style>
+        #impastoMessage {
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 88px;
+            color: orange;
+            font-weight: bold;
+            text-align: center;
+            z-index: 1000;
+            animation: hideImpasto 6s forwards;
+        }
+
+        #subMessage {
+            font-size: 36px;
+            color: orange;
+            margin-top: 10px;
+        }
+
+        @keyframes hideImpasto {
+            0% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { opacity: 0; display: none; }
+        }
+
+        /* START MENU */
+        #startMenu {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            background: black;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 48px;
+            z-index: 5000;
+        }
+
+        #startButton {
+            margin-top: 20px;
+            padding: 15px 40px;
+            font-size: 32px;
+            border-radius: 12px;
+            cursor: pointer;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Start Menu -->
+    <div id="startMenu">
+        <div>Impasto</div>
+        <button id="startButton">START</button>
+    </div>
+
+    <div id="impastoMessage">
+        Impasto
+        <div id="subMessage">Survive to paint</div>
+    </div>
+
+    <p id="scoreDisplay">Score</p>
+
+    <canvas id="myCanvas" height="600" width="600"></canvas>
+    <canvas id="myCanvas2" height="600" width="600"></canvas>
+
+    <script type="module" src="bird.js"></script>
+    <script type="module" src="pipeObstacle.js"></script>
+    <script type="module" src="challenges.js"></script>
+    <script type="module" src="challengesColor.js"></script>
+
+    <img id="coin" src="https://th.bing.com/th/id/R.8b3e1a05e652898cbc5ea74265cec005?rik=y1HY8El4OlqLJw&riu=http%3a%2f%2fwww.pngall.com%2fwp-content%2fuploads%2f4%2fDollar-Gold-Coin.png&ehk=QZFKRXZph1qha7R3yq4y0oY%2f4%2fAt0YWPFYFGZnOXcR4%3d&risl=&pid=ImgRaw&r=0" hidden>
+
+    <br>
+    <button id="drawSky">Draw Sky</button>
+    <button id="drawSun">Draw Sun</button>
+    <button id="drawGrass">Draw Sand</button>
+    <button id="drawRock">Draw Rock</button>
+    <button id="drawLuke">Draw Luke</button>
+    <button id="drawFire">Draw Fire</button>
+
+</body>
+</html>
